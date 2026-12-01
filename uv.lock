@@ -285,11 +285,11 @@ wheels = [
 
 [[package]]
 name = "filelock"
-version = "4.3.1"
+version = "4.3.2"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/e6/86/a5b9ec254b90efb180e390e31a4fa50a93b714d6e4174fa9a4ee25607159/filelock-4.3.1.tar.gz", hash = "sha256:4c5ee627c401f1863ac6a0de9a14a28d3bb5f8c730b45e2fd6e5dbc79cf34b9e", size = 742330, upload-time = "2026-11-23T18:01:13.656Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b2/de/99f4266dc2b97503fe35af46d4bf54ea4d434bc322992103145c9de7da95/filelock-4.3.2.tar.gz", hash = "sha256:4f0a21c70447782453c06bb20a9863ee385ead1abaef22049af79289496851b3", size = 744182, upload-time = "2026-11-27T22:58:32.45Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/53/7b/678c8fbd372ff96375ac0bbdd20b78f20ef8ba6ca5966c49548fa5886557/filelock-4.3.1-py3-none-any.whl", hash = "sha256:79e43df8e9fe509cd83a3899a7c186c8077cbbe4d200a1ed3705c2f3bb6bc487", size = 244559, upload-time = "2026-11-23T18:01:12.261Z" },
+    { url = "https://files.pythonhosted.org/packages/d7/4f/6429bb372197194e65bb33885cd112c7008c2b9cf7496285874aa274e506/filelock-4.3.2-py3-none-any.whl", hash = "sha256:02a8801bc6b2a80921bf3d7895c63084d53bae2a3c86783adce5ae2b89a1825b", size = 244905, upload-time = "2026-11-27T22:58:31.01Z" },
 ]
 
 [[package]]
@@ -1320,25 +1320,22 @@ wheels = [
 
 [[package]]
 name = "pysplashsurf"
-version = "0.14.1.0"
+version = "0.14.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/20/c0/59a4a1a6a99c691f4fc6e254a73b4fa64986fb1ce66d2329fb4263f7c238/pysplashsurf-0.14.1.0.tar.gz", hash = "sha256:8304e3c923a8b5c6b59e9d9091fb868012053d48ae9bddf907354bd70ce063ac", size = 484484, upload-time = "2026-03-21T20:19:02.348Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/5b/81/593dc9e96cde1932316f1b3dc1c1fc7300f4ff6de3f38b94562a855be800/pysplashsurf-0.14.2.0.tar.gz", hash = "sha256:d51dcec070df6ee69212683c9e1f457492ad1d9e88c6afb6bd35a70a7606c00f", size = 486077, upload-time = "2026-11-30T19:28:16.499Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/61/aa/7ce5cad68114741af6fe24ca9eac8ccf2bdb03cac7e5ad4a3c42a26aee4a/pysplashsurf-0.14.1.0-cp310-abi3-macosx_14_0_arm64.whl", hash = "sha256:02b4611637ed24995fb5431b11a023def834d30decd890f28199da8d0ffce7a9", size = 2615685, upload-time = "2026-03-21T20:18:47.045Z" },
-    { url = "https://files.pythonhosted.org/packages/87/ce/3df4bb87f4d86e3ef00308e7e8703c0204703e141ba0b80cbca2dacca228/pysplashsurf-0.14.1.0-cp310-abi3-manylinux2010_i686.manylinux2014_i686.manylinux_2_12_i686.manylinux_2_17_i686.whl", hash = "sha256:b90a2bcb36ced23f9ef726affabd75dc374264f5ec0dc44e0dcac683a856d2a1", size = 2902497, upload-time = "2026-03-21T20:18:48.348Z" },
-    { url = "https://files.pythonhosted.org/packages/2e/82/b919bf251d78d1697d46e5a5baa11a4e47b19733b8286520b8edf121880f/pysplashsurf-0.14.1.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:e6b98725ded001b20a58e189218ecd5e9b842ecd12b70d1a5468425301afa743", size = 2667841, upload-time = "2026-03-21T20:18:49.734Z" },
-    { url = "https://files.pythonhosted.org/packages/ce/9e/9afca118186d324d68a30db82ad3a97338a9f2802ffd333c0a0c25a36c76/pysplashsurf-0.14.1.0-cp310-abi3-manylinux2014_armv7l.manylinux_2_17_armv7l.whl", hash = "sha256:758af61529e868be1dd8bfd57cfc8549cfda1a31caec76a0107a879511d04572", size = 2722866, upload-time = "2026-03-21T20:18:51.084Z" },
-    { url = "https://files.pythonhosted.org/packages/ef/f1/3ef801ccbc42d2f6b862511587bfce8b8e974379f711bcdb2fe125288c01/pysplashsurf-0.14.1.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:c0bf294ed8eecdf499bb7821a5fb1d7cb5c79a7801e73aebadba13e50d073508", size = 2898981, upload-time = "2026-03-21T20:18:52.509Z" },
-    { url = "https://files.pythonhosted.org/packages/02/82/1df59fe9980b34f30dae65296d4af04e5cf17cb4ecb5eb93d25cd516b1f0/pysplashsurf-0.14.1.0-cp310-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:79b150436365258ef5c6eb88ba8bb995b481b559e55a681706d1c17077a25b13", size = 2768804, upload-time = "2026-03-21T20:18:53.636Z" },
-    { url = "https://files.pythonhosted.org/packages/40/75/dcaa1d59b01ea9966b3c18d9782bae2ffc3a37cd2b4e2236673ff3830339/pysplashsurf-0.14.1.0-cp310-abi3-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:9ecbe468c93d7fbc3af4a410801a2468b822f8a5406d0ce7289614003d331d64", size = 2818475, upload-time = "2026-03-21T20:18:54.684Z" },
-    { url = "https://files.pythonhosted.org/packages/17/26/e4b5356840220b535fc6585028d1cb805758c26084b114153508fa382c36/pysplashsurf-0.14.1.0-cp310-abi3-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:0efaa134417426b2a5739794c06920e2181f8fb331752068726a7f6c73e0826f", size = 2986990, upload-time = "2026-03-21T20:18:56.048Z" },
-    { url = "https://files.pythonhosted.org/packages/16/f6/1870e6faadb0eae58c2ac4c03e47ecff954717d5da68de8d43e41b037c66/pysplashsurf-0.14.1.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:27a96c2e8350b14715a9c13987ece9747cbfca30736f9d95e27edf61c5978510", size = 2970359, upload-time = "2026-03-21T20:18:57.414Z" },
-    { url = "https://files.pythonhosted.org/packages/b2/71/50fa4018144c9a14d94075f71c677d5b6c8e7dcc5ce27ab114dbfb2130ab/pysplashsurf-0.14.1.0-cp310-abi3-win32.whl", hash = "sha256:5adcd387f77f80bef2e3fe05e176ba83e950e7ec524f5c3ad4a9d0764de4c80c", size = 2460405, upload-time = "2026-03-21T20:18:58.75Z" },
-    { url = "https://files.pythonhosted.org/packages/d2/0b/dc9b881ae0c970601ad71c04b4e9ac311388c572aca51c596b33ea916c6c/pysplashsurf-0.14.1.0-cp310-abi3-win_amd64.whl", hash = "sha256:d0cb601a46c2df54d7e8a4b31ac840e67bbc123d52dfe3e2bc2506314139f910", size = 2837768, upload-time = "2026-03-21T20:18:59.824Z" },
-    { url = "https://files.pythonhosted.org/packages/f6/cf/8a6da08522f6f7f0c8d1ddd8282b450f0e83b25ac129ef54873373092bf2/pysplashsurf-0.14.1.0-cp310-abi3-win_arm64.whl", hash = "sha256:060f5f1e91b226ec50fe8271df0e8db2f4351b3db8349b798aa41d74d8873905", size = 2617115, upload-time = "2026-03-21T20:19:00.992Z" },
+    { url = "https://files.pythonhosted.org/packages/08/dd/9abe3fa86be337148c48071b343ff7381826c0abcf05c3fccbfa513df778/pysplashsurf-0.14.2.0-cp310-abi3-macosx_15_0_arm64.whl", hash = "sha256:fd0e8eaf6d14dcbfb4df71163784986d5345cec10218663abf47cd9d263a41c1", size = 2543602, upload-time = "2026-11-30T19:28:05.088Z" },
+    { url = "https://files.pythonhosted.org/packages/cf/ae/c58626d1b19f36ce1e864f24b2007a5b9d8c188d0fe2ad59401261ce6736/pysplashsurf-0.14.2.0-cp310-abi3-manylinux2010_i686.manylinux2014_i686.manylinux_2_12_i686.manylinux_2_17_i686.whl", hash = "sha256:30645104fb421dfba15887063f1c6cf096f01b7c3b89e48fdacae504b6d7a827", size = 2846730, upload-time = "2026-11-30T19:28:06.533Z" },
+    { url = "https://files.pythonhosted.org/packages/54/86/ee71d4f3e362e884707fa1810d99ffd1dc68a005f2e222d1e8d6d37449be/pysplashsurf-0.14.2.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:084a6e863238b4b19e88e06fe058bdb1fc7d8d16d2465e69a73fcdbbb0679279", size = 2657645, upload-time = "2026-11-30T19:28:07.613Z" },
+    { url = "https://files.pythonhosted.org/packages/57/0e/1b6229e62c955d32fedde0bd632c24690164d5dc3fe3f81e404b20067e9e/pysplashsurf-0.14.2.0-cp310-abi3-manylinux2014_armv7l.manylinux_2_17_armv7l.whl", hash = "sha256:27206cc7cbf266e287eb4f47c2a2bf6b031061f56485f332e87c2384936a4c62", size = 2750565, upload-time = "2026-11-30T19:28:08.896Z" },
+    { url = "https://files.pythonhosted.org/packages/2d/5a/acff91079d88a3cd7cc682417ed82aa45d22b52e8f44dc86b75cbdd2ccfa/pysplashsurf-0.14.2.0-cp310-abi3-manylinux2014_i686.manylinux_2_17_i686.whl", hash = "sha256:e989b83a27b89e6a4a2749f0e0d97e9727a30b09e1b0ff9d910191498c25ab18", size = 2926002, upload-time = "2026-11-30T19:28:10.252Z" },
+    { url = "https://files.pythonhosted.org/packages/13/8d/f846fed57e2658ecb90ccc9b9a8daf7c70fd60df915b0c89632a66103408/pysplashsurf-0.14.2.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:af415116c58199eca010d0b4639dc17f82746dcbe1b50df000fecee3806e9226", size = 2803663, upload-time = "2026-11-30T19:28:11.48Z" },
+    { url = "https://files.pythonhosted.org/packages/63/f2/7070e39caebde96e37fea3a929bd8dbb2665fbfa6a11e28ac38482e419b8/pysplashsurf-0.14.2.0-cp310-abi3-win32.whl", hash = "sha256:b410cce0fc1b9df1c2eb8aa72a03ecf6f92d5a9d29658494d6681de3d3d0eed8", size = 2455826, upload-time = "2026-11-30T19:28:12.734Z" },
+    { url = "https://files.pythonhosted.org/packages/53/1f/f99e41eea02f426f9c37bb0e61c596b801b983dcd61aee4b8ff72fb704df/pysplashsurf-0.14.2.0-cp310-abi3-win_amd64.whl", hash = "sha256:6f54cb4d9865e288e2674e05ed1a333a78990e97569eef3d29385dada42f3961", size = 2789706, upload-time = "2026-11-30T19:28:13.899Z" },
+    { url = "https://files.pythonhosted.org/packages/33/09/9b8e35b437080a7af599c1a8d3442daadc0cf2eb412adfd5140ef9597aac/pysplashsurf-0.14.2.0-cp310-abi3-win_arm64.whl", hash = "sha256:6dfe3e5f8812959e36c41fcf749f881a060c8bef7b9606cf1122abb865be93b7", size = 2571665, upload-time = "2026-11-30T19:28:15.171Z" },
 ]
 
 [[package]]
@@ -1582,14 +1579,14 @@ wheels = [
 
 [[package]]
 name = "tifffile"
-version = "2026.11.16"
+version = "2026.11.26"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d6/e1/f09384869bcf78bae3a794a86d8a90753fb2a6f4646c07ec941ff629cd33/tifffile-2026.11.16.tar.gz", hash = "sha256:d9c246d464f1c3ca9ab62c5225b3ff45578f33629029dbbd9f62f4e901702726", size = 462802, upload-time = "2026-11-17T03:35:19.648Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d1/d7/d1f14418e759dca772b49c3fbc9319d686cb1bdb26b2326896600ecd4a7d/tifffile-2026.11.26.tar.gz", hash = "sha256:1ae33db235b269809a1e18e123fbaf19aca8adfbc624b92ab10e83d15b0f12a0", size = 462559, upload-time = "2026-11-27T02:01:19.779Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/cf/3a/483491be6f7eb070d1c22b1182bbbc0243e85bf5903fafe3f80b6aeb3dba/tifffile-2026.11.16-py3-none-any.whl", hash = "sha256:d2103c2537f185868f0a880eceba590b316aa1981bd76d91028e5f2eb0e1a6e6", size = 279737, upload-time = "2026-11-17T03:35:18.375Z" },
+    { url = "https://files.pythonhosted.org/packages/5a/56/f8e1db6bc942ab6457a13c7ea8975d183b683fb9939dcc5cc59e39ad2c48/tifffile-2026.11.26-py3-none-any.whl", hash = "sha256:5a8abf8e792a94f43e5c318931fbc2fd61fb9469ca095cdc94a396f45d51cca5", size = 281496, upload-time = "2026-11-27T02:01:18.427Z" },
 ]
 
 [[package]]
