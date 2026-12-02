@@ -724,7 +724,7 @@ wheels = [
 
 [[package]]
 name = "mujoco"
-version = "4.0.1"
+version = "4.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "glfw" },
@@ -733,33 +733,33 @@ dependencies = [
     { name = "numpy" },
     { name = "pyopengl" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/33/f7/235af1e87699ca1b1433cd1220c92742a39725ec3b61c1c151e7f9ef9f71/mujoco-4.0.1.tar.gz", hash = "sha256:bf669f944288038571a79dbbb98c9e94d4b9b2d97eaae5c98cf75f74be2f1c6d", size = 154912, upload-time = "2026-11-11T16:25:30.149Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2b/8f/fd5a2f687a7215933894c026a7b5180442c0c63f0832d735f88a51244777/mujoco-4.1.0.tar.gz", hash = "sha256:a4e1bc9b979abaf090890cabb1456cfe6590586d0359e12c610813c6c1d1a079", size = 154890, upload-time = "2026-12-01T16:33:29.527Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/37/50/a347e51f8a85cffcd02111165ea2b50508abeb89a30661bfe5442b1de411/mujoco-4.0.1-py3-none-any.whl", hash = "sha256:3a0ce4c6cd76dd599a89e60513ac1b03404642363a42267bcfd6b028cc753417", size = 108623, upload-time = "2026-11-11T16:25:28.431Z" },
+    { url = "https://files.pythonhosted.org/packages/73/11/176cb8b2763a78a32bb0f65e7217da384fc1bde31c97711b96de42af6ff8/mujoco-4.1.0-py3-none-any.whl", hash = "sha256:eda027b90442bbd786862f7a2d6125162712ea2a5066228413678c3ed02b359b", size = 108621, upload-time = "2026-12-01T16:33:27.604Z" },
 ]
 
 [[package]]
 name = "mujoco-core"
-version = "4.0.1"
+version = "4.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e8/fb/55e0bbfa81dc9f0c1db559813cba914a267f2547c43918c97e4c1597b134/mujoco_core-4.0.1.tar.gz", hash = "sha256:062883cac035b1b3ae6a769cccd155ecc8f06d8c1cb004c33e01d1cb0f0ccf49", size = 1849567, upload-time = "2026-11-11T16:19:55.415Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/80/5e/b3eb11ce0b83990a817c250dbbb23ae52d52f29ae11ccb9bfe4e640c2f87/mujoco_core-4.1.0.tar.gz", hash = "sha256:5be81b551dbc497ef570cdf59595838a34ed4ab475544ac9578017fe49023f7c", size = 1916919, upload-time = "2026-12-01T16:32:01.986Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d7/04/6f74f6ebcf90b24c0437f91eade610da586cae5a81fe824fa3e991d7493a/mujoco_core-4.0.1-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:69a49a94a889c7d4ba9bfb3103b0bff90f470923e68e81b4a7f159dab5bec8a7", size = 9932734, upload-time = "2026-11-11T16:19:14.637Z" },
-    { url = "https://files.pythonhosted.org/packages/41/b1/b7026e7892c5cdc7648bdba72fceb59fc3203553d138f3e2690b84bc20ff/mujoco_core-4.0.1-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:8302949d06b403a30a7ca3e5922c760847cd2a2a9c3d0b727955f833a140e6dc", size = 8975847, upload-time = "2026-11-11T16:19:17.083Z" },
-    { url = "https://files.pythonhosted.org/packages/c2/a1/52021bd39a8a471dcb197695df98ea4bc74f357e4c733cfaa0eebb76e17f/mujoco_core-4.0.1-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:a7f604671bc606ecd4753c32adba37587dc4022735e16c75c9f4fffd3e202bf2", size = 9691364, upload-time = "2026-11-11T16:19:19.605Z" },
-    { url = "https://files.pythonhosted.org/packages/2f/d2/e636e117610c4f4aab467ec827d672c8c8042e67adec72640f23867bd5e2/mujoco_core-4.0.1-cp314-cp314-win_amd64.whl", hash = "sha256:0a05aba091445450b8316ec7b05ddb49cac68f29ee540a16bb98b8ae86ad02f3", size = 8683112, upload-time = "2026-11-11T16:19:22.749Z" },
-    { url = "https://files.pythonhosted.org/packages/82/b0/9512a1f114d064063590821f26ba3dbd719e2b3ea2dd4b1c7d4c9145a80e/mujoco_core-4.0.1-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:dd51f3ceebd9c7360fa5ef7c0f58c6ab48acd536d11d1bd445d91bb855c2eb81", size = 10231423, upload-time = "2026-11-11T16:19:25.109Z" },
-    { url = "https://files.pythonhosted.org/packages/03/2d/80d4619d3e79dd1b52baba1b1680c6344812e13664416b79e23167f3e02e/mujoco_core-4.0.1-cp314-cp314t-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:c003d0fcebcd6ebcad79b79eba955536dc669786d986339ca724ac4fa862f616", size = 9262121, upload-time = "2026-11-11T16:19:27.833Z" },
-    { url = "https://files.pythonhosted.org/packages/8f/08/d3e6c955123f67ef2604c67fa169c03fd34a11c74c681d948a6fc8933476/mujoco_core-4.0.1-cp314-cp314t-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:d41110c1fcd214d628b5b188dd4a035675bd6acdf421858b2985ee5cf6901f85", size = 9666032, upload-time = "2026-11-11T16:19:30.23Z" },
-    { url = "https://files.pythonhosted.org/packages/00/6d/22606f772b6d20105929de241103a8a57bb462146c98f66c899560a9303e/mujoco_core-4.0.1-cp314-cp314t-win_amd64.whl", hash = "sha256:0367f250e239ce97b289e32a7846ced89abc87eaee5f4395aa456c20aa88aa0e", size = 9004454, upload-time = "2026-11-11T16:19:32.617Z" },
+    { url = "https://files.pythonhosted.org/packages/db/a7/5f39b03b4958845108db5187c76ec016c9739ee315c70b3024722082549d/mujoco_core-4.1.0-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:f94b4e5496c86a287acfd760eafc846c5ee4ac22bea971bc8c08d5796e2b8292", size = 10218106, upload-time = "2026-12-01T16:31:24.959Z" },
+    { url = "https://files.pythonhosted.org/packages/f9/c9/1b0bcb054396225656976062a9d552bbcac8e2b85c16758a056fcbd8c4d5/mujoco_core-4.1.0-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:39adff5314483fe847520cd27900d5c51031012edb817d2622ea292c9fab9e72", size = 9036617, upload-time = "2026-12-01T16:31:27.141Z" },
+    { url = "https://files.pythonhosted.org/packages/08/ae/6da9129134a395c1688c18b259e81b43680678c4d5b0d50f88ac7ff2319c/mujoco_core-4.1.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:7ff4f41c12f26242c47528cac6a9debe672d313da327a006018f2d09afc7aa31", size = 9754904, upload-time = "2026-12-01T16:31:29.941Z" },
+    { url = "https://files.pythonhosted.org/packages/99/69/2605fabd5af2e8508e7b9a835a192173ee028a48f7ffbabea47ce3ab5f39/mujoco_core-4.1.0-cp314-cp314-win_amd64.whl", hash = "sha256:6984e4d7c333185fb0a61d22bce7f40f6852bd736f16dd07e8daf2f88ee59402", size = 8753647, upload-time = "2026-12-01T16:31:32.002Z" },
+    { url = "https://files.pythonhosted.org/packages/04/51/b6f95c79bc1d4e54ba410bf2740d079c1efcd97b52e9a990f293d593fbde/mujoco_core-4.1.0-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:31682cde4bf26d58499f45ed82a8cfab46f8c0c22ea873b574e9306d5519c404", size = 10314148, upload-time = "2026-12-01T16:31:34.098Z" },
+    { url = "https://files.pythonhosted.org/packages/28/8b/a6627a34b25c8ee2d0e926830427777b0d5e1108b25b5829c15a5e196727/mujoco_core-4.1.0-cp314-cp314t-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:c315df7ee98899e346c365acb8303b7c28ebcb7994df71515f311c5acfe123fa", size = 9238834, upload-time = "2026-12-01T16:31:36.261Z" },
+    { url = "https://files.pythonhosted.org/packages/a3/6f/e0864dfb28c4c24398157e17b43ceb3fafd45e489cc45b29df8ed68fd9d1/mujoco_core-4.1.0-cp314-cp314t-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:8c0c6ad0f5645c13a1864eb1c8744ff83a7a934bad1b63f0bf9c436aa6dcaa72", size = 9875594, upload-time = "2026-12-01T16:31:38.821Z" },
+    { url = "https://files.pythonhosted.org/packages/6c/72/26d3ad365fdd144f8477dd471434c5eb3e24e1339b1e1dbdd2493ec80ed3/mujoco_core-4.1.0-cp314-cp314t-win_amd64.whl", hash = "sha256:4551796ddab998242793b856f7b5a1d2f5e3dcf1955f20894bb25c99f5763e9f", size = 8923208, upload-time = "2026-12-01T16:31:40.865Z" },
 ]
 
 [[package]]
 name = "mujoco-studio"
-version = "4.0.1"
+version = "4.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "mujoco-core" },
@@ -767,25 +767,25 @@ dependencies = [
     { name = "numpy" },
     { name = "websockets" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e7/eb/57a62669a40678a8e01d7bd05ce3122af948a19c81fff6c386f5e9dc1c3b/mujoco_studio-4.0.1.tar.gz", hash = "sha256:d5bc8ba43d747737c3922411a7b6466f984983018abdd5f46bb8ba20f6c4cece", size = 421236, upload-time = "2026-11-11T16:21:53.784Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d2/fe/8f519600b9d0258cda1c1b6d3dca09b87cd6450a938a328fb887440b1fb2/mujoco_studio-4.1.0.tar.gz", hash = "sha256:10c42f9eeae272e72548ef925529d09f6fd28002fb8365f8f4b71554ff7c6d92", size = 435165, upload-time = "2026-12-01T16:33:08.874Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/10/10/df8afbc0c6be0ac9ee67d3e4aecbd5d0a244d4d1815a75ed9cd166f6e5f3/mujoco_studio-4.0.1-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:97769087a45147b9fb268be9d9a21704d459597bbd51fc13a9a18ba3f85e679b", size = 7843302, upload-time = "2026-11-11T16:21:21.657Z" },
-    { url = "https://files.pythonhosted.org/packages/be/2b/c4590b63b47e1c2b13edc1c35a7f2e741dbc2428ed3e1a7f7e4384a59aea/mujoco_studio-4.0.1-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:b357e13ce28cf4f4dd295f114d4b0e82d1feee7111a8ffe1350622d965299600", size = 8293746, upload-time = "2026-11-11T16:21:23.875Z" },
-    { url = "https://files.pythonhosted.org/packages/8d/9f/a9530a7d499929e526086887d115844583aeb60200ff5b044afd6df59815/mujoco_studio-4.0.1-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:0b61366845178e3586c397813910aca870d2a0bd873aaf886abbe5da7ecd4ad7", size = 8746819, upload-time = "2026-11-11T16:21:26.065Z" },
-    { url = "https://files.pythonhosted.org/packages/e9/19/a85c8b88c137009d1d346c5586a9c927b8b425eae6a41185e45e35e0cb4b/mujoco_studio-4.0.1-cp314-cp314-win_amd64.whl", hash = "sha256:6ac5101abd06d9fa93b29586deb13770739a877f43130e501ae37344ea747618", size = 8298609, upload-time = "2026-11-11T16:21:28.221Z" },
-    { url = "https://files.pythonhosted.org/packages/4a/0b/d82feb76770c14309fb7fd85d188ae9e0796abb847d4e41bd363d851e238/mujoco_studio-4.0.1-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:9ee8b9538f27cedab6098d20a82d357e68214b4abfb9451ca0854b83122c840d", size = 7867936, upload-time = "2026-11-11T16:21:30.062Z" },
-    { url = "https://files.pythonhosted.org/packages/8d/8b/9edef95507d9fa7f2d05e3d67a9449c97ddcc89723d536242a07fbfc400c/mujoco_studio-4.0.1-cp314-cp314t-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:4e7ab01683047b7fb99f2c5c38207b575ce12e2c4f4d9dfa2f81db4e7fbddb7a", size = 8348985, upload-time = "2026-11-11T16:21:32.033Z" },
-    { url = "https://files.pythonhosted.org/packages/a5/ae/9424b4553c753173fae124b41ce17ced17c0619c07ae26c0cd08bd8bb875/mujoco_studio-4.0.1-cp314-cp314t-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:1e15902b5744aa1d3cab583a8080cb1de3241474c25b829aed114c5c93620881", size = 8757721, upload-time = "2026-11-11T16:21:33.907Z" },
-    { url = "https://files.pythonhosted.org/packages/0c/57/daa8a28c156e8519c012fccd1b06c3f33eb404af59808d1d8d4d6ec2e6a1/mujoco_studio-4.0.1-cp314-cp314t-win_amd64.whl", hash = "sha256:d95c65dba5396bec10e1227c9941b1db148448b5afc783286ed95636d7850183", size = 8336362, upload-time = "2026-11-11T16:21:36.641Z" },
+    { url = "https://files.pythonhosted.org/packages/af/f3/a90bb85347dc3173d34ae33ea79fc5bb9199beb20b955828d166cf691bc6/mujoco_studio-4.1.0-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:1dc8abb9f9071a2b92c9a8464db22cfea0a8dff6e7715a98c33228bfd3025687", size = 7160869, upload-time = "2026-12-01T16:32:39.028Z" },
+    { url = "https://files.pythonhosted.org/packages/44/a2/3f8ce045b0f53ef5458f6f8bcb7a0681fc60d14ee26ffac28a2414d9847d/mujoco_studio-4.1.0-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:6b644288a9c74098d4526ab57caa95c086669f57808b112be6ea7d9f55a0ad13", size = 7601801, upload-time = "2026-12-01T16:32:40.789Z" },
+    { url = "https://files.pythonhosted.org/packages/60/33/e1227f18bf756eec5ace810a2ef2bd47ff5f9d32272aa5fefedb2efadd6f/mujoco_studio-4.1.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:9714789697d8bdc91959e9f6f2c6278dd286fec3e19412354a126bddf42ad163", size = 8060430, upload-time = "2026-12-01T16:32:42.414Z" },
+    { url = "https://files.pythonhosted.org/packages/a2/ef/3e7f60c2ec91b54df003a44187a6b43cd8b30b724b7ae772abb28b700d30/mujoco_studio-4.1.0-cp314-cp314-win_amd64.whl", hash = "sha256:9cea4e2d8f15d9355f2252b15c74ee4669d31e3def7f0f261a650945ce6a85d6", size = 7582725, upload-time = "2026-12-01T16:32:44.028Z" },
+    { url = "https://files.pythonhosted.org/packages/dc/ab/b349bd45c2758969a09e3f1a061d3c4c26f5aef869e444589b1df3eadf16/mujoco_studio-4.1.0-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:11adfc256b2fb282a8f4d4cfd93a025482cfb3ed132a75449c23d16f463a8a33", size = 7189016, upload-time = "2026-12-01T16:32:45.798Z" },
+    { url = "https://files.pythonhosted.org/packages/16/11/511eddc4d89218f2db89ec617db3867de7141799fe72d25cbad0460190cf/mujoco_studio-4.1.0-cp314-cp314t-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:b36c682fb72de358a729027b860b0fe4a4424bd1520889e7f87cdd95162b0539", size = 7660610, upload-time = "2026-12-01T16:32:47.76Z" },
+    { url = "https://files.pythonhosted.org/packages/5d/8a/f347a8709bed7339b48608fd16c9ded4027dafd1ade386d3baee93ae2e91/mujoco_studio-4.1.0-cp314-cp314t-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:8c439acd91597e9944c9cf9641477e86da87c393a98f01eed4282c402a407d2f", size = 8072718, upload-time = "2026-12-01T16:32:50.014Z" },
+    { url = "https://files.pythonhosted.org/packages/94/a5/533a36aa716cb71dc220edd2478153186f34b8c0362405a63919be9e8b7f/mujoco_studio-4.1.0-cp314-cp314t-win_amd64.whl", hash = "sha256:8698347c925e278288dc1aff23178e3200d6702f2b0389964a2c9249a7278867", size = 7622222, upload-time = "2026-12-01T16:32:51.704Z" },
 ]
 
 [[package]]
 name = "mujoco-studio-wasm"
-version = "4.0.1"
+version = "4.1.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/5b/20/d58817c428a858f9df7e46b18ea0434a581544a61756908f23acfb0cda38/mujoco_studio_wasm-4.0.1.tar.gz", hash = "sha256:90eb6c05d57e5b3171cf8a2ac4f491e3f1a1dcab2c06375f49b5c98dac8d5bfa", size = 2482121, upload-time = "2026-11-11T16:20:47.965Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f3/a5/244c4fe1414a556e388f5f5cb61fa12c95a715fa225a17290a31e37c6517/mujoco_studio_wasm-4.1.0.tar.gz", hash = "sha256:7bf9601dc4561ecd76b5f4eca3d1b3d4f9e86aacdc7821a2c4326cd36c16c668", size = 2584839, upload-time = "2026-12-01T16:32:08.285Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b9/f7/f59dc75abfbc4f232666ada6ae3946da0af8a8bcd46f058ee063786c3681/mujoco_studio_wasm-4.0.1-py3-none-any.whl", hash = "sha256:14d724721c971ec208baeb6b449797a9cd456ea0331bc8e8a8722e7823e60ccc", size = 2442076, upload-time = "2026-11-11T16:20:45.826Z" },
+    { url = "https://files.pythonhosted.org/packages/f3/f0/e784efd985867c745395410d89985d705de93ca4dac85fb41cb7ab8bf65c/mujoco_studio_wasm-4.1.0-py3-none-any.whl", hash = "sha256:588562726c1ace9d78e3778a17f944b23b904376fa5ea26fa52840c5267e8f7f", size = 2545870, upload-time = "2026-12-01T16:32:05.977Z" },
 ]
 
 [[package]]
