@@ -5,19 +5,22 @@ import math
 from pathlib import Path
 
 import pytest
-from pxr import Usd, UsdPhysics
+from pxr import Usd, UsdGeom, UsdPhysics
 
-from mh3_genesis.simulator import _public_joint_name
+from mh3_genesis.config import DEFAULT_CAMERA_MOUNTS
+from mh3_genesis.simulator import _public_joint_name, _public_link_name
 
 
-def test_public_head_and_wrist_bounds_use_radians_after_usd_conversion() -> None:
-    """Check that simplified names expose the current hardware head and model wrist bounds.
+def test_public_head_and_arm_bounds_use_radians_after_usd_conversion() -> None:
+    """Check that simplified names expose the current effective head and arm bounds.
     :return: None after validating the authored USD limits in SI units.
     :rtype: None
     """
     stage = Usd.Stage.Open(str(Path(__file__).parents[1] / "assets/MH3.usd"))
     expected = {
-        "head_yaw": (-1.4, 3.1), "head_pitch": (-0.4, 1.0),
+        "head_yaw": (-1.39626, 3.14159265), "head_pitch": (-0.698132, 1.0472),
+        "left_3": (-1.5708, 1.5708), "left_5": (-1.5708, 1.5708),
+        "right_3": (-1.5708, 1.5708), "right_5": (-1.5708, 1.5708),
         "left_6": (-0.3, 0.3), "left_7": (-0.3, 0.3),
         "right_6": (-0.3, 0.3), "right_7": (-0.3, 0.3),
     }
@@ -33,3 +36,34 @@ def test_public_head_and_wrist_bounds_use_radians_after_usd_conversion() -> None
     assert found.keys() == expected.keys()
     for name, bounds in expected.items():
         assert found[name] == pytest.approx(bounds, abs=2e-6)
+
+
+@pytest.mark.parametrize(
+    ("rig", "parent_name", "assembly"),
+    (
+        ("base", "mobile_base_link", "base_zedx_camera_link/ZED_X/base_link/ZED_X"),
+        ("head", "head_camera_base_frame", "head_zedxm_camera_link/ZED_XM/base_link/ZED_XM"),
+    ),
+)
+def test_default_stereo_mounts_match_usd(rig: str, parent_name: str, assembly: str) -> None:
+    """Verify that the renderer uses the bundled USD's camera transforms.
+    :param rig: Configured stereo rig prefix.
+    :type rig: str
+    :param parent_name: Authored parent link name.
+    :type parent_name: str
+    :param assembly: Relative USD path to the stereo assembly.
+    :type assembly: str
+    :return: None after checking both eye transforms.
+    :rtype: None
+    """
+    stage = Usd.Stage.Open(str(Path(__file__).parents[1] / "assets/MH3.usd"))
+    cache = UsdGeom.XformCache()
+    parent = stage.GetPrimAtPath(f"/MH3/{parent_name}")
+    body_inverse = cache.GetLocalToWorldTransform(parent).GetInverse()
+    for eye in ("left", "right"):
+        camera = stage.GetPrimAtPath(f"/MH3/{parent_name}/{assembly}/Camera{eye.title()}")
+        pose = (cache.GetLocalToWorldTransform(camera) * body_inverse).GetTranspose()
+        link, reference = DEFAULT_CAMERA_MOUNTS[f"{rig}_{eye}"]
+        assert link == _public_link_name(parent_name)
+        for row, expected in enumerate(reference):
+            assert list(pose[row]) == pytest.approx(expected, abs=1e-8)
