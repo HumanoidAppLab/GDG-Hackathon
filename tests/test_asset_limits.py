@@ -67,3 +67,17 @@ def test_default_stereo_mounts_match_usd(rig: str, parent_name: str, assembly: s
         assert link == _public_link_name(parent_name)
         for row, expected in enumerate(reference):
             assert list(pose[row]) == pytest.approx(expected, abs=1e-8)
+
+def test_axle_reference_and_consumer_names() -> None:
+    """Retain the standalone hand aliases and the nonphysical axle frame on the chassis.
+    :return: None after checking the local displacement and public link identities.
+    :rtype: None
+    """
+    stage = Usd.Stage.Open(str(Path(__file__).parents[1] / "assets/MH3.usd"))
+    axle = stage.GetPrimAtPath("/MH3/mobile_base_link/base_link")
+    assert axle.IsA(UsdGeom.Xform) and not axle.HasAPI(UsdPhysics.RigidBodyAPI)
+    assert tuple(UsdGeom.Xformable(axle).GetLocalTransformation().ExtractTranslation()) == pytest.approx((.2, 0., 0.))
+    for name in ("L_gripper_base_link", "R_gripper_base_link", "L_miidle_1", "R_liitle_1"):
+        assert stage.GetPrimAtPath("/MH3/" + name).HasAPI(UsdPhysics.RigidBodyAPI)
+    assert _public_link_name("L_miidle_1") == _public_link_name("L_middle_1")
+    assert _public_link_name("R_liitle_1") == _public_link_name("R_little_1")
