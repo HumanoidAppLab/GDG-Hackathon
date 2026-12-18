@@ -22,7 +22,7 @@ DEFAULT_CAMERA_MOUNTS: dict[str, tuple[str, tuple[tuple[float, float, float, flo
     "base_left": (
         "mobile_base",
         (
-            (0.0, 0.0, -1.0, 0.282159),
+            (0.0, 0.0, -1.0, 0.082159),
             (-1.0, 0.0, 0.0, 0.060000),
             (0.0, 1.0, 0.0, 0.107314),
             (0.0, 0.0, 0.0, 1.0),
@@ -31,7 +31,7 @@ DEFAULT_CAMERA_MOUNTS: dict[str, tuple[str, tuple[tuple[float, float, float, flo
     "base_right": (
         "mobile_base",
         (
-            (0.0, 0.0, -1.0, 0.282159),
+            (0.0, 0.0, -1.0, 0.082159),
             (-1.0, 0.0, 0.0, -0.060000),
             (0.0, 1.0, 0.0, 0.107314),
             (0.0, 0.0, 0.0, 1.0),

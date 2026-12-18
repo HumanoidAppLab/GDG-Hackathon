@@ -59,6 +59,7 @@ def _public_link_name(name: str) -> str:
     """
     # Map special USD link identifiers to clean public link aliases.
     special = {
+        "base_link": "mobile_base",
         "base_link_head": "head_base",
         "base_link_torso": "torso_base",
         "head_camera_base_frame": "head_camera_mount",

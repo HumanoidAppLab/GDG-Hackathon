@@ -212,6 +212,7 @@ Discover all link identifiers using `sim.link_names` before passing one to `sim.
 - **Arm segments:** `left_arm_1` through `left_arm_7` (and `right_arm_1` through `right_arm_7`).
 - **Gripper bases:** `left_gripper_base`, `right_gripper_base`.
 - **Fingertips:** `left_index_tip`, `left_middle_tip`, `left_thumb_tip`, etc.
+- **Base:** `mobile_base` is the physical drive axle. The chassis center is 0.20 m behind it. Stereo mounts are expressed relative to the axle.
 - **Torso & head:** `torso_base`, `head_base`, `head_camera_mount`.
 
 ## Using the API
