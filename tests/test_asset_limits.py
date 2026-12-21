@@ -74,6 +74,9 @@ def test_axle_reference_and_consumer_names() -> None:
     :rtype: None
     """
     stage = Usd.Stage.Open(str(Path(__file__).parents[1] / "assets/MH3.usd"))
+    lift, = [UsdPhysics.PrismaticJoint(prim) for prim in stage.Traverse()
+             if prim.IsA(UsdPhysics.PrismaticJoint) and _public_joint_name(prim.GetName()) == "slider"]
+    assert (lift.GetLowerLimitAttr().Get(), lift.GetUpperLimitAttr().Get()) == pytest.approx((0., .20))
     axle = stage.GetPrimAtPath("/MH3/base_link")
     assert axle.IsA(UsdGeom.Xform) and axle.HasAPI(UsdPhysics.RigidBodyAPI)
     chassis = stage.GetPrimAtPath("/MH3/base_link/mobile_base_link")

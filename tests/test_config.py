@@ -20,6 +20,7 @@ def test_load_default_config() -> None:
     # Verify core configuration parameters are loaded with positive physical values.
     assert config.robot_usd.is_file()
     assert config.dt == 0.01
+    assert config.slider_max_velocity_mps == 0.005
     assert config.enable_gravity_compensation is True
     assert config.dashboard_camera_fps == 15.0
     assert len(config.joint_kp) > 0

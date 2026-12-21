@@ -282,7 +282,7 @@ class SimulatorConfig:
     joint_kv: dict[str, float] = field(default_factory=dict)
     slider_position_kp: float = 350000.0
     slider_position_kv: float = 4000.0
-    slider_max_velocity_mps: float = 0.008
+    slider_max_velocity_mps: float = 0.005
     slider_max_reference_lead_m: float = 0.015
     slider_max_force_n: float = 400.0
     wheel_radius_m: float = 0.1
